@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Askmeidentity Community Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      background-color: #f0f0f0;
+    }
+
+    .hero-background {
+      background: linear-gradient(to right, #4B0082, #8A2BE2);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-background::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-repeat: no-repeat;
+      background-size: cover;
+      opacity: 0.1;
+    }
+
+    .gradient-text {
+      background: linear-gradient(to right, #DDA0DD, #E6E6FA);
+      -webkit-background-clip: text;
+      /* Vendor prefix for Webkit browsers (Chrome, Safari) */
+      background-clip: text;
+      /* Standard CSS property */
+      -webkit-text-fill-color: transparent;
+    }
+
+    .search-input {
+      background-color: rgba(255, 255, 255, 0.1);
+      border: none;
+      color: white;
+    }
+
+    .search-input::placeholder {
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .image-container {
+      position: relative;
+      z-index: 10;
+      height: 500px;
+      display: flex;
+      align-items: flex-end;
+      transform: translateX(5%);
+    }
+
+    .woman-image {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.3));
+    }
+
+    .image-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(75, 0, 130, 0.8), transparent 50%);
+      z-index: 20;
+    }
+
+    /* Style for the overlapping banner */
+    .video-banner-overlay {
+      position: absolute;
+      top: 0;
+      right: 0;
+      /* Using Tailwind classes for the rest of the styling */
+    }
+
+    .testimonial-card {
+      left: -15%;
+    }
+
+    .why-learn-bg {
+      background: linear-gradient(to right, #4B0082, #8A2BE2);
+      clip-path: polygon(0 0, 100% 15%, 100% 100%, 0 85%);
+      /* Custom shape for the section */
+    }
+
+    .category-card {
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+      transition: all 0.3s ease;
+    }
+
+    .category-card:hover {
+      box-shadow: 0 10px 20px rgba(139, 92, 246, 0.4);
+      transform: translateY(-5px);
+    }
+
+    .subscribe-card {
+      background: linear-gradient(135deg, #A855F7 0%, #EC4899 100%);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      position: relative;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .footer-bg {
+      background: linear-gradient(to right, #6D28D9, #A855F7);
+    }
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+  <header class="bg-white shadow-sm py-0 px-8 flex justify-between items-center relative z-20">
+    <div class="flex items-center">
+      <img src="./Hero section/Askmeidentity 2.png" alt="Askmeidentity Logo" class="h-18 mr-3">
+    </div>
+    <nav class="flex space-x-8 text-gray-600 font-medium">
+      <a href="#" class="hover:text-purple-600 transition-colors duration-200">Home</a>
+      <a href="#" class="hover:text-purple-600 transition-colors duration-200">About</a>
+      <a href="#" class="hover:text-purple-600 transition-colors duration-200">Courses</a>
+      <a href="#" class="hover:text-purple-600 transition-colors duration-200">Contact</a>
+    </nav>
+    <div class="flex items-center space-x-6">
+      <a href="#" class="text-gray-600 hover:text-purple-600 transition-colors duration-200"><i
+          class="fas fa-shopping-cart"></i></a>
+      <a href="#" class="text-gray-600 hover:text-purple-600 transition-colors duration-200"><i
+          class="fas fa-bell"></i></a>
+      <a href="#" class="text-gray-600 hover:text-purple-600 transition-colors duration-200"><i
+          class="fas fa-search"></i></a>
+      <a href="#" class="text-gray-600 hover:text-purple-600 transition-colors duration-200">Login</a>
+      <button
+        class="bg-purple-600 text-white px-6 py-2 rounded-lg font-medium hover:bg-purple-700 transition-colors duration-200">Signup</button>
+    </div>
+  </header>
+
+  <section class="hero-background min-h-[calc(100vh-6rem)] flex items-center py-20 px-8 relative overflow-hidden">
+    <div class="container mx-auto flex flex-col md:flex-row items-center justify-between relative z-10">
+
+      <div class="text-white w-full md:w-1/2 mb-10 md:mb-0 pr-0 md:pr-12">
+        <p class="text-lg mb-4 text-gray-200 uppercase tracking-wide">SUCCESSFUL COACHES ARE VISIONARIES</p>
+        <h1 class="text-6xl font-extrabold leading-tight mb-8">
+          Good <span class="gradient-text">coaching</span> is <br>
+          good teaching & <br>
+          nothing else.
+        </h1>
+        <div class="flex space-x-4 mb-10">
+          <button
+            class="bg-white text-purple-700 px-8 py-4 rounded-full font-semibold shadow-lg hover:bg-gray-100 transition-all duration-300 transform hover:scale-105">
+            View Courses
+          </button>
+          <button
+            class="border border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-purple-700 transition-all duration-300 transform hover:scale-105">
+            Get Free Consultation
+          </button>
+        </div>
+        <div class="flex items-center bg-white bg-opacity-10 rounded-full p-2 w-full max-w-lg shadow-inner">
+          <input type="text" placeholder="What do you want to learn today?"
+            class="search-input flex-grow py-3 px-6 rounded-l-full focus:outline-none placeholder:text-gray-300">
+          <button
+            class="bg-purple-700 text-white px-6 py-3 rounded-full font-semibold ml-2 hover:bg-purple-800 transition-colors duration-200 transform hover:scale-105">
+            <i class="fas fa-search mr-2"></i> Search
+          </button>
+        </div>
+      </div>
+
+      <div class="w-full md:w-1/2 flex flex-col items-center relative">
+
+        <div
+          class="bg-white p-6 rounded-lg shadow-lg absolute top-10 md:top-20 md:left-0 testimonial-card z-20 max-w-xs transform -rotate-3 hover:rotate-0 transition-transform duration-300">
+          <p class="font-bold text-gray-800 mb-2">Shyam</p>
+          <p class="text-sm text-gray-600 mb-4">
+            In a coaching role, you ask the questions and rely more on your staff, who become the experts, to provide
+            the information.
+          </p>
+          <div class="flex items-center text-yellow-500 text-sm">
+            <i class="fas fa-star mr-1"></i> 4.9
+          </div>
+        </div>
+
+        <div class="image-container w-full max-w-md mx-auto relative z-10 left-14">
+          <img src="./Hero section/brunette-woman-hugging-laptop 1.png" alt="Professional Woman"
+            class="woman-image rounded-lg">
+          <div class="image-overlay"></div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="absolute bottom-0 left-1/4 transform -translate-x-1/2 translate-y-1/2 w-96 h-96 rounded-full border-4 border-dashed border-white border-opacity-20 z-0">
+    </div>
+    <div
+      class="absolute bottom-0 left-1/4 transform -translate-x-1/2 translate-y-1/2 w-80 h-80 rounded-full border-4 border-dashed border-white border-opacity-10 z-0">
+    </div>
+  </section>
+
+  <section class="bg-gradient-to-r from-purple-900 to-purple-800 py-8">
+    <div class="container mx-auto flex justify-around items-center opacity-75">
+      <img src="./Hero section/Link ⏵ brand6.png.png" alt="Spotify" class="h-8">
+      <img src="./Hero section/Link ⏵ brand1.png.png" alt="Amazon" class="h-8">
+      <img src="./Hero section/Link ⏵ brand6.png (1).png" alt="Spotify" class="h-8">
+      <img src="./Hero section/Link ⏵ brand3.png.png" alt="CISCO" class="h-8">
+      <img src="./Hero section/Link ⏵ brand5.png.png" alt="Logitech" class="h-8">
+      <img src="./Hero section/Link ⏵ brand1.png (1).png" alt="Amazon" class="h-8">
+    </div>
+  </section>
+
+  <section class="py-20 bg-gray-50 relative">
+    <div class="container mx-auto text-center">
+      <h2 class="text-4xl font-extrabold text-gray-900 mb-2">
+        Featured <span class="text-purple-600">Course</span>
+      </h2>
+      <p class="text-sm uppercase tracking-wider text-gray-500 mb-12">THE FEATURE COURSES ARE WE INVENTED OUR TEACHING
+        PART</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-xl shadow-lg p-4 transition-all duration-300 hover:shadow-2xl hover:scale-[1.02]">
+          <img src="./Courses section/Mask group.png" alt="Course Image"
+            class="w-full h-60 object-cover rounded-lg mb-4">
+          <p class="text-xs text-gray-500 mb-2">1,957 Students | 01h 53m</p>
+          <h3 class="font-semibold text-gray-900 mb-4 text-left">Motion Graphics: Create a Nice Typography Animation
+          </h3>
+          <div class="flex justify-between items-center pt-2 border-t">
+            <span class="text-lg font-bold text-purple-600">Rs.499</span>
+            <a href="#" class="text-gray-500 hover:text-purple-600"><i class="fas fa-shopping-basket"></i></a>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg p-4 transition-all duration-300 hover:shadow-2xl hover:scale-[1.02]">
+          <img src="./Courses section/Mask group (1).png" alt="Course Image"
+            class="w-full h-60 object-cover rounded-lg mb-4">
+          <p class="text-xs text-gray-500 mb-2">9,575 Students | 01h 51m</p>
+          <h3 class="font-semibold text-gray-900 mb-4 text-left">Advance PHP knowledge with JS to make smart web</h3>
+          <div class="flex justify-between items-center pt-2 border-t"><span
+              class="text-lg font-bold text-purple-600">Rs.499</span><a href="#"
+              class="text-gray-500 hover:text-purple-600"><i class="fas fa-shopping-basket"></i></a></div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg p-4 transition-all duration-300 hover:shadow-2xl hover:scale-[1.02]">
+          <img src="./Courses section/Mask group (2).png" alt="Course Image"
+            class="w-full h-60 object-cover rounded-lg mb-4">
+          <p class="text-xs text-gray-500 mb-2">2,957 Students | 02h 49m</p>
+          <h3 class="font-semibold text-gray-900 mb-4 text-left">Education Software and PHP and JS System Script</h3>
+          <div class="flex justify-between items-center pt-2 border-t"><span
+              class="text-lg font-bold text-purple-600">Rs.499</span><a href="#"
+              class="text-gray-500 hover:text-purple-600"><i class="fas fa-shopping-basket"></i></a></div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg p-4 transition-all duration-300 hover:shadow-2xl hover:scale-[1.02]">
+          <img src="./Courses section/Mask group (3).png" alt="Course Image"
+            class="w-full h-60 object-cover rounded-lg mb-4">
+          <p class="text-xs text-gray-500 mb-2">5,437 Students | 01h 48m</p>
+          <h3 class="font-semibold text-gray-900 mb-4 text-left">The Complete Financial Analyst Training & Investing
+          </h3>
+          <div class="flex justify-between items-center pt-2 border-t"><span
+              class="text-lg font-bold text-purple-600">Rs.499</span><a href="#"
+              class="text-gray-500 hover:text-purple-600"><i class="fas fa-shopping-basket"></i></a></div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg p-4 transition-all duration-300 hover:shadow-2xl hover:scale-[1.02]">
+          <img src="./Courses section/Mask group (4).png" alt="Course Image"
+            class="w-full h-60 object-cover rounded-lg mb-4">
+          <p class="text-xs text-gray-500 mb-2">595 Students | 01h 01m</p>
+          <h3 class="font-semibold text-gray-900 mb-4 text-left">Marketing 2023: Complete Guide To Instagram Growth
+          </h3>
+          <div class="flex justify-between items-center pt-2 border-t"><span
+              class="text-lg font-bold text-purple-600">Rs.499</span><a href="#"
+              class="text-gray-500 hover:text-purple-600"><i class="fas fa-shopping-basket"></i></a></div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg p-4 transition-all duration-300 hover:shadow-2xl hover:scale-[1.02]">
+          <img src="./Courses section/Mask group (5).png" alt="Course Image"
+            class="w-full h-60 object-cover rounded-lg mb-4">
+          <p class="text-xs text-gray-500 mb-2">4,581 Students | 01h 00m</p>
+          <h3 class="font-semibold text-gray-900 mb-4 text-left">Learn 3D Modelling and Design for Beginners
+          </h3>
+          <div class="flex justify-between items-center pt-2 border-t"><span
+              class="text-lg font-bold text-purple-600">Rs.499</span><a href="#"
+              class="text-gray-500 hover:text-purple-600"><i class="fas fa-shopping-basket"></i></a></div>
+        </div>
+      </div>
+
+      <button
+        class="mt-16 bg-purple-600 text-white px-10 py-4 rounded-lg font-medium hover:bg-purple-700 transition-colors duration-200 shadow-lg hover:shadow-xl">
+        Explore courses
+      </button>
+    </div>
+  </section>
+
+  <section class="why-learn-bg text-white py-24 mt-[-80px] mb-[-80px]">
+    <div class="container mx-auto text-center px-4">
+      <h2 class="text-3xl font-bold mb-4">Why <span class="gradient-text">learn</span> with our courses?</h2>
+      <p class="max-w-3xl mx-auto text-gray-200 mb-12">
+        We are providing the best courses and top classes. And extradinery placement training...
+      </p>
+
+      <div class="flex flex-col md:flex-row justify-center space-y-8 md:space-y-0 md:space-x-12">
+        <div class="max-w-xs p-4 flex flex-col items-center">
+          <div class="text-4xl text-white mb-4"><i class="fas fa-laptop-code"></i></div>
+          <p class="text-2xl font-extrabold mb-2">01. Learn</p>
+          <p class="text-sm text-gray-300">Learn continually. There is always "one more thing" to learn.</p>
+        </div>
+        <div class="max-w-xs p-4 flex flex-col items-center border-l border-r border-white border-opacity-30">
+          <div class="text-4xl text-white mb-4"><i class="fas fa-graduation-cap"></i></div>
+          <p class="text-2xl font-extrabold mb-2">02. Graduate</p>
+          <p class="text-sm text-gray-300">Be bold, be courageous, be your best.</p>
+        </div>
+        <div class="max-w-xs p-4 flex flex-col items-center">
+          <div class="text-4xl text-white mb-4"><i class="fas fa-briefcase"></i></div>
+          <p class="text-2xl font-extrabold mb-2">03. Work</p>
+          <p class="text-sm text-gray-300">Great companies are built in the office with hard work put in by team.</p>
+        </div>
+      </div>
+
+      <div
+        class="absolute top-1/4 left-0 transform -translate-x-1/2 w-48 h-48 rounded-full border border-white border-opacity-30">
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-gray-50">
+    <div class="container mx-auto text-center px-4">
+      <h2 class="text-4xl font-extrabold text-gray-900 mb-2">Top <span class="text-purple-600">Categories</span></h2>
+      <p class="text-gray-500 mb-16">100+ unique online course list designs</p>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6">
+        <a href="#" class="category-card bg-white p-6 rounded-xl flex flex-col items-center text-center">
+          <div class="bg-red-500 text-white p-4 rounded-xl mb-4 text-2xl hover:bg-red-600 transition-colors"><i
+              class="fas fa-chart-line"></i></div>
+          <p class="font-semibold text-gray-800">Digtal Marketing</p>
+          <p class="text-sm text-gray-500">25 Courses</p>
+        </a>
+        <a href="#" class="category-card bg-white p-6 rounded-xl flex flex-col items-center text-center">
+          <div class="bg-green-500 text-white p-4 rounded-xl mb-4 text-2xl hover:bg-green-600 transition-colors"><i
+              class="fas fa-code"></i></div>
+          <p class="font-semibold text-gray-800">Web Development</p>
+          <p class="text-sm text-gray-500">16 Courses</p>
+        </a>
+        <a href="#" class="category-card bg-white p-6 rounded-xl flex flex-col items-center text-center">
+          <div class="bg-purple-500 text-white p-4 rounded-xl mb-4 text-2xl hover:bg-purple-600 transition-colors"><i
+              class="fas fa-paint-brush"></i></div>
+          <p class="font-semibold text-gray-800">Art & Humanities</p>
+          <p class="text-sm text-gray-500">76 Courses</p>
+        </a>
+        <a href="#" class="category-card bg-white p-6 rounded-xl flex flex-col items-center text-center">
+          <div class="bg-yellow-500 text-white p-4 rounded-xl mb-4 text-2xl hover:bg-yellow-600 transition-colors"><i
+              class="fas fa-user-tie"></i></div>
+          <p class="font-semibold text-gray-800">Personal Development</p>
+          <p class="text-sm text-gray-500">22 Courses</p>
+        </a>
+        <a href="#" class="category-card bg-white p-6 rounded-xl flex flex-col items-center text-center">
+          <div class="bg-teal-500 text-white p-4 rounded-xl mb-4 text-2xl hover:bg-teal-600 transition-colors"><i
+              class="fas fa-cogs"></i></div>
+          <p class="font-semibold text-gray-800">IT and Software</p>
+          <p class="text-sm text-gray-500">110 Courses</p>
+        </a>
+        <a href="#" class="category-card bg-white p-6 rounded-xl flex flex-col items-center text-center">
+          <div class="bg-lime-500 text-white p-4 rounded-xl mb-4 text-2xl hover:bg-lime-600 transition-colors"><i
+              class="fas fa-palette"></i></div>
+          <p class="font-semibold text-gray-800">Graphic Design</p>
+          <p class="text-sm text-gray-500">85 Courses</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 relative overflow-hidden">
+    <div class="container mx-auto px-4 flex justify-center">
+      <div class="subscribe-card p-12 rounded-3xl w-full max-w-4xl text-center">
+        <h2 class="text-3xl font-extrabold text-white mb-4">
+          Subscribe For Get Update <br> Every New Courses
+        </h2>
+        <p class="text-white text-opacity-80 mb-8">
+          20K+ students daily learn with Eduvi. Subscribe for new courses.
+        </p>
+        <div class="flex justify-center">
+          <input type="email" placeholder="enter your email"
+            class="w-full max-w-sm py-3 px-6 rounded-full border-none focus:ring-2 focus:ring-white focus:outline-none text-gray-800"
+            style="background-color: rgba(255, 255, 255, 0.9);">
+          <button
+            class="bg-purple-800 text-white px-8 py-3 rounded-full font-semibold ml-4 hover:bg-purple-900 transition-colors duration-200">
+            Subscribe
+          </button>
+        </div>
+        <div class="absolute w-8 h-8 bg-blue-400 rounded-lg transform -rotate-45 top-4 left-4 z-0 opacity-50"></div>
+        <div class="absolute w-10 h-10 bg-blue-400 rounded-lg transform -rotate-45 bottom-4 right-4 z-0 opacity-50">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pb-24 pt-0 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="relative w-full max-w-4xl mx-auto rounded-xl overflow-hidden shadow-2xl mb-24">
+        <img src="./Video section/Rectangle 8691.png" alt="Video Placeholder" class="w-full h-auto object-cover">
+        <div class="absolute inset-0 flex items-center justify-center bg-black bg-opacity-30">
+          <button
+            class="text-white text-5xl p-6 rounded-full bg-purple-600 bg-opacity-80 hover:bg-opacity-100 transition-all duration-300 transform hover:scale-110">
+            <i class="fas fa-play"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-extrabold text-gray-900 mb-2">Testimonials</h2>
+        <p class="text-gray-500">What our student say about us</p>
+      </div>
+
+      <div class="flex flex-col md:flex-row justify-center space-y-8 md:space-y-0 md:space-x-8">
+        <div
+          class="bg-white p-8 rounded-lg shadow-lg max-w-sm transition-all duration-300 hover:shadow-xl hover:translate-y-[-3px]">
+          <div class="flex items-center mb-4">
+            <img src="./testimonials section/th (1) 4.png" alt="Student 1" class="rounded-full mr-4">
+            <div class="text-yellow-500"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
+          </div>
+          <p class="text-gray-600 text-sm italic">"Such an amazing trainer and easily understand the entire syllabus,
+            and the guidence will be super and good to the way of exploring."</p>
+        </div>
+        <div
+          class="bg-white p-8 rounded-lg shadow-lg max-w-sm transition-all duration-300 hover:shadow-xl hover:translate-y-[-3px]">
+          <div class="flex items-center mb-4">
+            <img src="./testimonials section/th (1) 4.png" alt="Student 2" class="rounded-full mr-4">
+            <div class="text-yellow-500"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          </div>
+          <p class="text-gray-600 text-sm italic">"Such an amazing trainer and easily understand the entire syllabus,
+            and the guidence will be super and good to the way of exploring."</p>
+        </div>
+        <div
+          class="bg-white p-8 rounded-lg shadow-lg max-w-sm transition-all duration-300 hover:shadow-xl hover:translate-y-[-3px]">
+          <div class="flex items-center mb-4">
+            <img src="./testimonials section/th (1) 4.png" alt="Student 3" class="rounded-full mr-4">
+            <div class="text-yellow-500"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
+          </div>
+          <p class="text-gray-600 text-sm italic">"Such an amazing trainer and easily understand the entire syllabus,
+            and the guidence will be super and good to the way of exploring."</p>
+        </div>
+      </div>
+
+      <div class="flex justify-end mt-8 space-x-4 text-purple-600">
+        <button
+          class="w-10 h-10 rounded-full border border-purple-600 hover:bg-purple-600 hover:text-white transition-colors"><i
+            class="fas fa-arrow-left"></i></button>
+        <button
+          class="w-10 h-10 rounded-full border border-purple-600 hover:bg-purple-600 hover:text-white transition-colors"><i
+            class="fas fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-bg text-white pt-20 pb-4 relative">
+    <div
+      class="container mx-auto px-4 grid grid-cols-2 md:grid-cols-5 gap-12 border-b border-white border-opacity-30 pb-10">
+      <div>
+        <h3 class="text-2xl font-bold mb-4">Connect</h3>
+        <div class="flex items-center mb-4">
+          <img src="./Footer section/Askmeidentity 1.png" alt="Askmeidentity Logo" class="h-14 mr-3">
+        </div>
+        <p class="text-xs text-gray-200">Sri jaganath Nivas, B-1/104/305/D/C, Pragati Colony, Bairamalguda, Nearh Sabah
+          Kunta, Hyd, 500005</p>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold mb-6">Classes</h3>
+        <ul class="space-y-3 text-sm">
+          <li><a href="#" class="hover:underline">Classroom courses</a></li>
+          <li><a href="#" class="hover:underline">Virtual classroom courses</a></li>
+          <li><a href="#" class="hover:underline">E-learning courses</a></li>
+          <li><a href="#" class="hover:underline">Video courses</a></li>
+          <li><a href="#" class="hover:underline">Offline Courses</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold mb-6">Community</h3>
+        <ul class="space-y-3 text-sm">
+          <li><a href="#" class="hover:underline">Learners</a></li>
+          <li><a href="#" class="hover:underline">Partners</a></li>
+          <li><a href="#" class="hover:underline">Developers</a></li>
+          <li><a href="#" class="hover:underline">Transactions</a></li>
+          <li><a href="#" class="hover:underline">Blog</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold mb-6">Quick links</h3>
+        <ul class="space-y-3 text-sm">
+          <li><a href="#" class="hover:underline">Home</a></li>
+          <li><a href="#" class="hover:underline">Professional Education</a></li>
+          <li><a href="#" class="hover:underline">Courses</a></li>
+          <li><a href="#" class="hover:underline">Admissions</a></li>
+          <li><a href="#" class="hover:underline">Testimonial</a></li>
+          <li><a href="#" class="hover:underline">Programs</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold mb-6">More</h3>
+        <ul class="space-y-3 text-sm">
+          <li><a href="#" class="hover:underline">Press</a></li>
+          <li><a href="#" class="hover:underline">Investors</a></li>
+          <li><a href="#" class="hover:underline">Terms</a></li>
+          <li><a href="#" class="hover:underline">Privacy</a></li>
+          <li><a href="#" class="hover:underline">Help</a></li>
+          <li><a href="#" class="hover:underline">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center pt-6">
+      <p class="text-sm text-gray-200 mb-4 md:mb-0">
+        Copyright © 2023 askmeidentity. All Rights Reserved
+      </p>
+      <div class="flex space-x-4 text-xl">
+        <a href="#"
+          class="w-10 h-10 flex items-center justify-center rounded-full bg-white bg-opacity-20 hover:bg-opacity-40 transition-all duration-200"><i
+            class="fab fa-instagram"></i></a>
+        <a href="#"
+          class="w-10 h-10 flex items-center justify-center rounded-full bg-white bg-opacity-20 hover:bg-opacity-40 transition-all duration-200"><i
+            class="fab fa-whatsapp"></i></a>
+        <a href="#"
+          class="w-10 h-10 flex items-center justify-center rounded-full bg-white bg-opacity-20 hover:bg-opacity-40 transition-all duration-200"><i
+            class="fab fa-twitter"></i></a>
+        <a href="#"
+          class="w-10 h-10 flex items-center justify-center rounded-full bg-white bg-opacity-20 hover:bg-opacity-40 transition-all duration-200"><i
+            class="fab fa-linkedin-in"></i></a>
+        <a href="#"
+          class="w-10 h-10 flex items-center justify-center rounded-full bg-white bg-opacity-20 hover:bg-opacity-40 transition-all duration-200"><i
+            class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
